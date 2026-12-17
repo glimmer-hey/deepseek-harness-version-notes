@@ -1,0 +1,42 @@
+{
+  "name": "deepseek-harness-version-notes",
+  "version": "1.0.0",
+  "description": "常驻的当前版本说明入口：侧栏品牌行显示版本号，点开查看该版本的更新内容",
+  "keywords": [
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "version",
+    "changelog",
+    "release-notes"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "DSH": ">=0.3.0-rc.1 <0.3.1"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
