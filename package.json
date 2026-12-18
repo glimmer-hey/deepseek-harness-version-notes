@@ -1,6 +1,6 @@
 {
   "name": "version-notes",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "常驻的当前 Harness 版本说明入口：侧栏品牌行显示版本号，点开查看该版本的更新内容",
   "keywords": [
     "deepseek-harness",

@@ -1,5 +1,11 @@
 # 更新记录
 
+## 1.0.4
+
+- README 新增「兼容性」一节：宿主版本范围、已验证基线、渲染载体与上界说明。
+- 无功能改动。
+
+
 ## 1.0.3
 
 - 补 package.json 的 repository / homepage / bugs 字段，修复 npm 受信发布时 provenance 来源校验失败（E422）。
