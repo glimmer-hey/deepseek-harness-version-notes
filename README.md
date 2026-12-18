@@ -1,4 +1,4 @@
-# Version Notes
+# version-notes
 
 An always-on version chip beside the sidebar brand. Click it to read the release notes of the **running** version — no need to open GitHub or wait for an update prompt.
 
@@ -11,7 +11,7 @@ An always-on version chip beside the sidebar brand. Click it to read the release
 
 ## Install
 
-Search "version notes" or `deepseek-harness-version-notes` in the plugin market, or install straight from the repository URL.
+Search "version notes" or `version-notes` in the plugin market, or run `npm i version-notes`.
 
 ## Rules
 

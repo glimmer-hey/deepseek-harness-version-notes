@@ -1,4 +1,4 @@
-# 版本说明（Version Notes）
+# 版本说明（version-notes）
 
 在侧栏品牌行常驻一枚版本号小胶囊，点开即可查看**当前运行版本**的更新内容。不用去翻 GitHub，也不用等升级提示。
 
@@ -11,7 +11,7 @@
 
 ## 安装
 
-插件市场搜索「版本说明」或 `deepseek-harness-version-notes` 安装；也可以直接指定仓库地址安装。
+插件市场搜索「版本说明」或 `version-notes` 安装；也可以 `npm i version-notes`，或直接指定仓库地址安装。
 
 ## 显示规则
 
