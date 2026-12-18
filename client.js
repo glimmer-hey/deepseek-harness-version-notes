@@ -1,6 +1,6 @@
 /** Version notes — an always-on chip beside the brand that opens the notes for the running version. */
 (() => {
-  const PLUGIN_ID = "harness-update-notes";
+  const PLUGIN_ID = "version-notes";
   const REPO = "deepseek-ai/deepseek-harness";
   const TAG_PREFIX = "deepseek-harness-v";
   const CACHE_MS = 60 * 60 * 1000;
