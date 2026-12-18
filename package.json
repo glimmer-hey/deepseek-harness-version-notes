@@ -1,6 +1,6 @@
 {
   "name": "version-notes",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "常驻的当前 Harness 版本说明入口：侧栏品牌行显示版本号，点开查看该版本的更新内容",
   "keywords": [
     "deepseek-harness",
@@ -39,5 +39,13 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/glimmer-hey/deepseek-harness-version-notes.git"
+  },
+  "homepage": "https://github.com/glimmer-hey/deepseek-harness-version-notes#readme",
+  "bugs": {
+    "url": "https://github.com/glimmer-hey/deepseek-harness-version-notes/issues"
   }
 }

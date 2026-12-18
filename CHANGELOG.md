@@ -1,5 +1,10 @@
 # 更新记录
 
+## 1.0.3
+
+- 补 package.json 的 repository / homepage / bugs 字段，修复 npm 受信发布时 provenance 来源校验失败（E422）。
+
+
 ## 1.0.2
 
 - 改为零轮询：取消全页 DOM 监听与定时器，仅在启动时有限重试插入胶囊。
